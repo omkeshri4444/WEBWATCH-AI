@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WebWatch AI</title><link rel="stylesheet" href="style.css"></head>
+<body><main>
+<h1>WebWatch AI</h1>
+<p>Add a topic or page. We tell you when something new appears.</p>
+<form id="form">
+  <select id="type"><option value="topic">Topic</option><option value="url">Page URL</option></select>
+  <input id="q" required minlength="3" placeholder="engineering scholarships in India">
+  <select id="freq"><option value="1440">Daily</option><option value="60">Hourly</option><option value="1">Every minute</option></select>
+  <button>Add watch</button>
+</form>
+<p id="msg" role="status"></p>
+<h2>Watches</h2><ul id="watches"></ul>
+<h2>Alerts</h2><ul id="alerts"></ul>
+</main><script src="app.js"></script></body></html>
